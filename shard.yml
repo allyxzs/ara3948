@@ -1,0 +1,10 @@
+name: ara3948
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Insurance Diary — financial diary of personal insurance with timeline, milestones and monthly retrospective (ARA 3948, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3948:
+    main: src/main.cr
