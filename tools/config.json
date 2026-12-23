@@ -1,0 +1,33 @@
+{
+ "n": 3948,
+ "name": "Insurance Diary",
+ "function": "financial diary of personal insurance with timeline, milestones and monthly retrospective",
+ "palette": "#22d3ee",
+ "layout": "dial",
+ "port": 39480,
+ "defaults": [
+  48.0,
+  3.0,
+  1800.0,
+  1500.0
+ ],
+ "result": [
+  300.0,
+  100.0,
+  16.67,
+  16.0
+ ],
+ "inputs": [
+  "Diary entries",
+  "Months covered",
+  "Total money in",
+  "Total money out"
+ ],
+ "outputs": [
+  "Net over the period",
+  "Average net per month",
+  "Kept share of money in (%)",
+  "Entries per month"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M96 20 #22d3ee50 24 24 52 24 96 #22d3ee68 94 94 66 96 20Z M28 92 #22d3ee48 62 70 42 92 26\" fill=\"none\" stroke=\"#22d3ee\" stroke-width=\"7\"/></svg>"
+}
